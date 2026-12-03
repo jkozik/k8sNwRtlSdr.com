@@ -8,6 +8,9 @@ spec:
   - name: weather-gateway
     namespace: envoy-gateway-system
   hostnames:
+  # napervilleweather.com and www moved here from nwcom (k8sNw.com, retired 2026-12-03)
+  - "napervilleweather.com"
+  - "www.napervilleweather.com"
   - "rtlsdr.napervilleweather.com"
   rules:
   - matches:
